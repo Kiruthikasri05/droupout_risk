@@ -1,0 +1,327 @@
+{
+  "success": true,
+  "students": [
+    {
+      "id": "student_1",
+      "name": "Emma Wilson",
+      "grade": "10th Grade",
+      "attendance": 65,
+      "average_grade": 68,
+      "risk_score": 0,
+      "risk_level": "low",
+      "trend": "stable",
+      "interventions_count": 1,
+      "last_update": "2025-01-03",
+      "historical_risk_data": [
+        {
+          "month": "Jan",
+          "riskScore": 5
+        },
+        {
+          "month": "Feb",
+          "riskScore": 0
+        },
+        {
+          "month": "Mar",
+          "riskScore": 0
+        },
+        {
+          "month": "Apr",
+          "riskScore": 0
+        },
+        {
+          "month": "May",
+          "riskScore": 0
+        },
+        {
+          "month": "Jun",
+          "riskScore": 0
+        }
+      ],
+      "subject_grades": [
+        {
+          "subject": "Math",
+          "grade": 57
+        },
+        {
+          "subject": "English",
+          "grade": 57
+        },
+        {
+          "subject": "Science",
+          "grade": 64
+        },
+        {
+          "subject": "History",
+          "grade": 69
+        },
+        {
+          "subject": "PE",
+          "grade": 66
+        }
+      ],
+      "ml_insights": [
+        "\u2705 Student is performing well - continue current support"
+      ]
+    },
+    {
+      "id": "student_2",
+      "name": "Michael Chen",
+      "grade": "11th Grade",
+      "attendance": 82,
+      "average_grade": 75,
+      "risk_score": 0,
+      "risk_level": "low",
+      "trend": "stable",
+      "interventions_count": 2,
+      "last_update": "2025-01-03",
+      "historical_risk_data": [
+        {
+          "month": "Jan",
+          "riskScore": 5
+        },
+        {
+          "month": "Feb",
+          "riskScore": 0
+        },
+        {
+          "month": "Mar",
+          "riskScore": 1
+        },
+        {
+          "month": "Apr",
+          "riskScore": 0
+        },
+        {
+          "month": "May",
+          "riskScore": 0
+        },
+        {
+          "month": "Jun",
+          "riskScore": 8
+        }
+      ],
+      "subject_grades": [
+        {
+          "subject": "Math",
+          "grade": 76
+        },
+        {
+          "subject": "English",
+          "grade": 69
+        },
+        {
+          "subject": "Science",
+          "grade": 64
+        },
+        {
+          "subject": "History",
+          "grade": 78
+        },
+        {
+          "subject": "PE",
+          "grade": 83
+        }
+      ],
+      "ml_insights": [
+        "\u2705 Student is performing well - continue current support"
+      ]
+    },
+    {
+      "id": "student_3",
+      "name": "Sarah Johnson",
+      "grade": "9th Grade",
+      "attendance": 95,
+      "average_grade": 88,
+      "risk_score": 0,
+      "risk_level": "low",
+      "trend": "stable",
+      "interventions_count": 1,
+      "last_update": "2025-01-03",
+      "historical_risk_data": [
+        {
+          "month": "Jan",
+          "riskScore": 9
+        },
+        {
+          "month": "Feb",
+          "riskScore": 0
+        },
+        {
+          "month": "Mar",
+          "riskScore": 2
+        },
+        {
+          "month": "Apr",
+          "riskScore": 0
+        },
+        {
+          "month": "May",
+          "riskScore": 0
+        },
+        {
+          "month": "Jun",
+          "riskScore": 0
+        }
+      ],
+      "subject_grades": [
+        {
+          "subject": "Math",
+          "grade": 100
+        },
+        {
+          "subject": "English",
+          "grade": 97
+        },
+        {
+          "subject": "Science",
+          "grade": 88
+        },
+        {
+          "subject": "History",
+          "grade": 78
+        },
+        {
+          "subject": "PE",
+          "grade": 92
+        }
+      ],
+      "ml_insights": [
+        "\u2705 Student is performing well - continue current support"
+      ]
+    },
+    {
+      "id": "student_4",
+      "name": "David Martinez",
+      "grade": "12th Grade",
+      "attendance": 70,
+      "average_grade": 65,
+      "risk_score": 0,
+      "risk_level": "low",
+      "trend": "stable",
+      "interventions_count": 3,
+      "last_update": "2025-01-03",
+      "historical_risk_data": [
+        {
+          "month": "Jan",
+          "riskScore": 0
+        },
+        {
+          "month": "Feb",
+          "riskScore": 0
+        },
+        {
+          "month": "Mar",
+          "riskScore": 0
+        },
+        {
+          "month": "Apr",
+          "riskScore": 6
+        },
+        {
+          "month": "May",
+          "riskScore": 0
+        },
+        {
+          "month": "Jun",
+          "riskScore": 4
+        }
+      ],
+      "subject_grades": [
+        {
+          "subject": "Math",
+          "grade": 66
+        },
+        {
+          "subject": "English",
+          "grade": 64
+        },
+        {
+          "subject": "Science",
+          "grade": 56
+        },
+        {
+          "subject": "History",
+          "grade": 75
+        },
+        {
+          "subject": "PE",
+          "grade": 55
+        }
+      ],
+      "ml_insights": [
+        "\u2705 Student is performing well - continue current support"
+      ]
+    },
+    {
+      "id": "student_5",
+      "name": "Olivia Brown",
+      "grade": "10th Grade",
+      "attendance": 85,
+      "average_grade": 78,
+      "risk_score": 0,
+      "risk_level": "low",
+      "trend": "stable",
+      "interventions_count": 2,
+      "last_update": "2025-01-03",
+      "historical_risk_data": [
+        {
+          "month": "Jan",
+          "riskScore": 0
+        },
+        {
+          "month": "Feb",
+          "riskScore": 0
+        },
+        {
+          "month": "Mar",
+          "riskScore": 0
+        },
+        {
+          "month": "Apr",
+          "riskScore": 9
+        },
+        {
+          "month": "May",
+          "riskScore": 3
+        },
+        {
+          "month": "Jun",
+          "riskScore": 3
+        }
+      ],
+      "subject_grades": [
+        {
+          "subject": "Math",
+          "grade": 85
+        },
+        {
+          "subject": "English",
+          "grade": 63
+        },
+        {
+          "subject": "Science",
+          "grade": 71
+        },
+        {
+          "subject": "History",
+          "grade": 78
+        },
+        {
+          "subject": "PE",
+          "grade": 66
+        }
+      ],
+      "ml_insights": [
+        "\u2705 Student is performing well - continue current support"
+      ]
+    }
+  ],
+  "model_metrics": {
+    "accuracy": 0.85,
+    "precision": 0.82,
+    "recall": 0.88
+  },
+  "total_students": 5,
+  "high_risk_count": 0
+}
